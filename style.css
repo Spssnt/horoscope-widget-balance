@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  background: #FAF7F4;
+  color: #5A4E4D;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.widget {
+  background: #FFFDFB;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 24px;
+  width: 320px;
+  text-align: center;
+}
+
+.symbol {
+  width: 50px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.date {
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  color: #8C7D7C;
+}
+
+.horoscope {
+  font-size: 1rem;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 0.85rem;
+  color: #AB9A98;
+}
