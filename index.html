@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Horoscope Balance</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: #fdf6f0;
+      color: #444;
+      text-align: center;
+      padding: 2rem;
+      border-radius: 20px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    .emoji {
+      font-size: 60px;
+      margin-bottom: 10px;
+    }
+    .date {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 1rem;
+    }
+    .quote {
+      font-style: italic;
+      margin-top: 1.5rem;
+      color: #7d5a50;
+    }
+  </style>
+</head>
+<body>
+  <div class="emoji">♎</div>
+  <h2>Horoscope Balance</h2>
+  <div class="date" id="date"></div>
+  <p>✨ Aujourd’hui, cherchez l’équilibre intérieur plutôt que la perfection extérieure. Vous rayonnez quand vous vous respectez. 🌿</p>
+  <div class="quote">“La paix vient de l’intérieur. Ne la cherchez pas à l’extérieur.” – Bouddha</div>
+
+  <script>
+    const date = new Date();
+    document.getElementById("date").innerText = date.toLocaleDateString('fr-FR', {
+      weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'
+    });
+  </script>
+</body>
+</html>
